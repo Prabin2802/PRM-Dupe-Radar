@@ -1,0 +1,19 @@
+#adminmenu #toplevel_page_prmdura .wp-menu-image img {
+	width: 20px;
+	height: 20px;
+	object-fit: contain;
+	padding: 6px 0 0;
+	opacity: 0.85;
+}
+
+#adminmenu #toplevel_page_prmdura:hover .wp-menu-image img,
+#adminmenu #toplevel_page_prmdura.wp-has-current-submenu .wp-menu-image img,
+#adminmenu #toplevel_page_prmdura.current .wp-menu-image img {
+	opacity: 1;
+}
+
+#adminmenu #toplevel_page_prmdura .wp-menu-image {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
